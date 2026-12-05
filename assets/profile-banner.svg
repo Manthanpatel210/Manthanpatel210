@@ -1,32 +1,71 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">Manthan Patel — AI Infrastructure Engineering</title>
-<desc id="desc">Midnight navy technical banner with electric blue infrastructure network, cloud, server and GPU motifs.</desc>
+<title id="title">Manthan Patel | AI Infrastructure, Platform and AI Systems Engineering</title>
+<desc id="desc">Premium midnight-blue engineering banner with a connected data-centre, GPU, security, distributed systems and observability visual language.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#061326"/><stop offset="1" stop-color="#0B2344"/></linearGradient>
-  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#28D7FF"/><stop offset="1" stop-color="#3978FF"/></linearGradient>
-  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#24517A" stroke-opacity=".22" stroke-width="1"/></pattern>
-  <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050D1C"/><stop offset=".55" stop-color="#0A1D37"/><stop offset="1" stop-color="#102B4B"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#48E2FF"/><stop offset=".52" stop-color="#398BFF"/><stop offset="1" stop-color="#786BFF"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102C4C"/><stop offset="1" stop-color="#09182D"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#4A83B8" stroke-opacity=".13"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="16"/></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
 </defs>
-<rect width="1200" height="360" rx="22" fill="url(#bg)"/><rect width="1200" height="360" rx="22" fill="url(#grid)"/>
-<circle cx="1000" cy="170" r="150" fill="#147DFF" opacity=".13" filter="url(#blur)"/>
-<path d="M770 60H1130V300H770Z" fill="none" stroke="#1C5B91" stroke-opacity=".55"/>
-<g stroke="url(#glow)" stroke-width="2" fill="none" opacity=".9">
-<path d="M830 130L930 85L1040 130L1110 90M830 130L930 190L1040 130L1110 190M930 85V190M1040 130V245L1110 280M930 190L830 255L930 300L1040 245"/>
-<path d="M760 180H830M1110 190H1160" stroke-dasharray="5 7"/>
-</g>
-<g fill="#0D2C50" stroke="#39BFFF" stroke-width="2">
-<rect x="790" y="104" width="80" height="52" rx="9"/><rect x="890" y="58" width="80" height="52" rx="9"/><rect x="1000" y="104" width="80" height="52" rx="9"/>
-<rect x="890" y="164" width="80" height="52" rx="9"/><rect x="790" y="230" width="80" height="52" rx="9"/><rect x="1000" y="219" width="80" height="52" rx="9"/>
-</g>
-<g fill="#48D9FF"><circle cx="812" cy="130" r="4"/><circle cx="828" cy="130" r="4"/><circle cx="844" cy="130" r="4"/><circle cx="912" cy="84" r="4"/><circle cx="928" cy="84" r="4"/><circle cx="944" cy="84" r="4"/><circle cx="1022" cy="130" r="4"/><circle cx="1038" cy="130" r="4"/><circle cx="1054" cy="130" r="4"/></g>
-<g fill="none" stroke="#44CFFF" stroke-width="2"><path d="M1094 48h38v38h-38zM1103 58h20v18h-20zM1094 290h38v28h-38zM1102 298h22v12h-22z"/></g>
+<rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+<ellipse cx="960" cy="180" rx="220" ry="150" fill="#167BFF" opacity=".16" filter="url(#glow)"/>
+<path d="M0 320H1200" stroke="#2C75B8" stroke-opacity=".35"/>
 <g font-family="Arial,Helvetica,sans-serif">
-<text x="76" y="92" fill="#55D8FF" font-size="15" font-weight="700" letter-spacing="4">ENGINEERING THE NEXT LEVEL</text>
-<text x="72" y="163" fill="#F4F8FF" font-size="58" font-weight="800" letter-spacing="1">MANTHAN PATEL</text>
-<text x="76" y="207" fill="#63CFFF" font-size="25" font-weight="700" letter-spacing="2">AI INFRASTRUCTURE ENGINEERING</text>
-<text x="76" y="247" fill="#C4D7EC" font-size="17" letter-spacing="1">AI SYSTEMS  •  PLATFORM  •  GPU COMPUTING</text>
-<path d="M76 276H520" stroke="#2B83D9" stroke-width="2"/>
-<text x="76" y="310" fill="#91AFCB" font-size="15" letter-spacing="1">BUILDING THE FOUNDATIONS OF INTELLIGENT INFRASTRUCTURE</text>
+  <text x="72" y="70" fill="#65DFFF" font-size="14" font-weight="700" letter-spacing="4">BUILDING WHAT POWERS INTELLIGENT SYSTEMS</text>
+  <text x="68" y="145" fill="#F4F8FF" font-size="56" font-weight="800" letter-spacing=".5">MANTHAN PATEL</text>
+  <text x="73" y="190" fill="#69D9FF" font-size="24" font-weight="700" letter-spacing="1.8">AI INFRASTRUCTURE ENGINEERING</text>
+  <text x="74" y="230" fill="#D1E1F2" font-size="15" font-weight="600" letter-spacing="1.3">PLATFORM SYSTEMS  •  GPU COMPUTING  •  DISTRIBUTED AI</text>
+  <text x="74" y="258" fill="#9CB6D1" font-size="14" letter-spacing="1.1">SECURITY  •  AUTOMATION  •  PERFORMANCE  •  RELIABILITY</text>
+  <path d="M74 283H560" stroke="url(#accent)" stroke-width="2.5"/>
+  <circle cx="74" cy="283" r="4" fill="#53DFFF"/>
+  <text x="74" y="315" fill="#8EAAC8" font-size="13" letter-spacing="1.5">DESIGN  /  BUILD  /  SECURE  /  SCALE  /  OPTIMISE</text>
 </g>
-<g fill="#54D7FF"><circle cx="770" cy="180" r="5"/><circle cx="1160" cy="190" r="5"/><circle cx="930" cy="300" r="5"/></g>
+<!-- Connected infrastructure architecture -->
+<g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".9">
+  <path d="M710 174H780L825 112H905L952 174H1035L1090 112H1150"/>
+  <path d="M710 174H780L825 238H905L952 174H1035L1090 238H1150"/>
+  <path d="M865 112V238M995 174V276M1090 112V238"/>
+  <path d="M740 174V92H800M740 174V258H800" stroke-dasharray="4 7"/>
+</g>
+<g fill="#0B2039" stroke="#4ACFFF" stroke-width="1.7">
+  <rect x="790" y="78" width="78" height="68" rx="10"/>
+  <rect x="870" y="145" width="88" height="68" rx="10"/>
+  <rect x="1045" y="78" width="88" height="68" rx="10"/>
+  <rect x="1045" y="204" width="88" height="68" rx="10"/>
+  <rect x="790" y="204" width="78" height="68" rx="10"/>
+</g>
+<!-- Server rack -->
+<g stroke="#5BDFFF" stroke-width="1.5" fill="url(#panel)">
+  <rect x="805" y="91" width="48" height="13" rx="3"/><rect x="805" y="110" width="48" height="13" rx="3"/>
+  <rect x="805" y="217" width="48" height="13" rx="3"/><rect x="805" y="236" width="48" height="13" rx="3"/>
+</g>
+<g fill="#5BE5FF">
+  <circle cx="814" cy="97.5" r="2.2"/><circle cx="814" cy="116.5" r="2.2"/><circle cx="814" cy="223.5" r="2.2"/><circle cx="814" cy="242.5" r="2.2"/>
+</g>
+<!-- GPU compute chip -->
+<g transform="translate(891 166)">
+  <rect x="0" y="0" width="46" height="26" rx="5" fill="#102E50" stroke="#65E3FF" stroke-width="1.5"/>
+  <path d="M8 7H38M8 13H38M8 19H38" stroke="#4ABEFF" stroke-width="1.5"/>
+  <path d="M-5 5H0M-5 13H0M-5 21H0M46 5H51M46 13H51M46 21H51" stroke="#65E3FF" stroke-width="1.5"/>
+</g>
+<!-- Security shield -->
+<g transform="translate(1068 92)" fill="none" stroke="#7DABFF" stroke-width="2">
+  <path d="M20 0L39 7V22C39 35 30 43 20 49C10 43 1 35 1 22V7Z"/>
+  <path d="M11 23L17 29L29 16" stroke="#65E7FF" stroke-width="2.5"/>
+</g>
+<!-- Observability pulse -->
+<g transform="translate(1060 220)" fill="none" stroke="#5BDFFF" stroke-width="2">
+  <path d="M0 20H12L19 8L28 32L36 15H55"/>
+  <circle cx="28" cy="20" r="31" stroke="#347DBA" stroke-opacity=".55"/>
+</g>
+<!-- Distributed nodes -->
+<g fill="#55DFFF" stroke="#0A1A30" stroke-width="3">
+  <circle cx="710" cy="174" r="7"/><circle cx="780" cy="174" r="6"/><circle cx="825" cy="112" r="6"/>
+  <circle cx="952" cy="174" r="7"/><circle cx="1035" cy="174" r="6"/><circle cx="1150" cy="112" r="6"/>
+  <circle cx="905" cy="238" r="6"/><circle cx="1090" cy="238" r="6"/>
+</g>
+<g fill="#A6DFFF" opacity=".8"><circle cx="1170" cy="58" r="2"/><circle cx="1187" cy="78" r="2"/><circle cx="1160" cy="300" r="2"/><circle cx="1190" cy="282" r="2"/></g>
 </svg>
