@@ -14,7 +14,7 @@
 
 # Manthan Patel
 
-### AI Infrastructure Engineering · Cloud · DevOps · AI Systems
+### AI Infrastructure Engineering · AI Systems
 
 **Building secure, scalable and reliable infrastructure for modern AI workloads.**
 
