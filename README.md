@@ -75,7 +75,11 @@ These are the tools and technologies planned across my roadmap. I will update th
 
 ### Networking & security
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,nginx, Wireshark&theme=dark" alt="Networking and Linux tool concepts">
+  <img src="https://img.shields.io/badge/TCP%2FIP-Networking-1677ff?style=for-the-badge">
+  <img src="https://img.shields.io/badge/DNS-Networking-1677ff?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Wireshark-Packet%20Analysis-1677ff?style=for-the-badge&logo=wireshark&logoColor=white">
+  <img src="https://img.shields.io/badge/SSH-Secure%20Access-1677ff?style=for-the-badge">
+  <img src="https://img.shields.io/badge/TLS-Transport%20Security-1677ff?style=for-the-badge">
 </p>
 
 **Learning areas:** TCP/IP · DNS · DHCP · Subnetting · Routing · Switching · Firewalls · SSH · TLS · IAM · Access control · Vulnerability management · Security fundamentals
