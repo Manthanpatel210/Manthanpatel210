@@ -2,6 +2,12 @@
 
 <img src="https://raw.githubusercontent.com/Manthanpatel210/Manthanpatel210/main/assets/profile-banner.svg" alt="Manthan Patel — AI Infrastructure Engineering" width="100%">
 
+<a href="https://knowledgebridge.co.jp/" target="_blank" rel="noopener noreferrer">
+  <img src="https://www.knowledgebridge.co.jp/img/banner01.png" alt="AI infrastructure visual: GPU computing, data-centre systems and high-performance infrastructure — image from Knowledge Bridge" width="100%">
+</a>
+
+<sub>AI infrastructure visual: GPU compute, storage and networking · Image source: <a href="https://knowledgebridge.co.jp/">Knowledge Bridge</a></sub>
+
 [![GitHub followers](https://img.shields.io/github/followers/Manthanpatel210?style=for-the-badge&logo=github&label=Followers&color=1677ff)](https://github.com/Manthanpatel210?tab=followers)
 [![Profile views](https://komarev.com/ghpvc/?username=Manthanpatel210&style=for-the-badge&color=1677ff)](https://github.com/Manthanpatel210)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0b9fe8?style=for-the-badge&logo=vercel&logoColor=white)](https://ai-infrastructure-portfolio-six.vercel.app/)
