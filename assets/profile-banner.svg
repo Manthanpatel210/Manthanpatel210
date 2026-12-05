@@ -21,10 +21,10 @@
 <g fill="#48D9FF"><circle cx="812" cy="130" r="4"/><circle cx="828" cy="130" r="4"/><circle cx="844" cy="130" r="4"/><circle cx="912" cy="84" r="4"/><circle cx="928" cy="84" r="4"/><circle cx="944" cy="84" r="4"/><circle cx="1022" cy="130" r="4"/><circle cx="1038" cy="130" r="4"/><circle cx="1054" cy="130" r="4"/></g>
 <g fill="none" stroke="#44CFFF" stroke-width="2"><path d="M1094 48h38v38h-38zM1103 58h20v18h-20zM1094 290h38v28h-38zM1102 298h22v12h-22z"/></g>
 <g font-family="Arial,Helvetica,sans-serif">
-<text x="76" y="92" fill="#55D8FF" font-size="15" font-weight="700" letter-spacing="4">ENGINEERING THE NEXT LAYER</text>
+<text x="76" y="92" fill="#55D8FF" font-size="15" font-weight="700" letter-spacing="4">ENGINEERING THE NEXT LEVEL</text>
 <text x="72" y="163" fill="#F4F8FF" font-size="58" font-weight="800" letter-spacing="1">MANTHAN PATEL</text>
 <text x="76" y="207" fill="#63CFFF" font-size="25" font-weight="700" letter-spacing="2">AI INFRASTRUCTURE ENGINEERING</text>
-<text x="76" y="247" fill="#C4D7EC" font-size="17" letter-spacing="1">CLOUD  •  DEVOPS  •  PLATFORM  •  AI INFERENCE</text>
+<text x="76" y="247" fill="#C4D7EC" font-size="17" letter-spacing="1">AI SYSTEMS  •  PLATFORM  •  GPU COMPUTING</text>
 <path d="M76 276H520" stroke="#2B83D9" stroke-width="2"/>
 <text x="76" y="310" fill="#91AFCB" font-size="15" letter-spacing="1">BUILDING THE FOUNDATIONS OF INTELLIGENT INFRASTRUCTURE</text>
 </g>
