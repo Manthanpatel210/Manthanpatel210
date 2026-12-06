@@ -30,6 +30,7 @@ My long-term focus is the infrastructure behind modern AI: Linux and networking,
 - 🔐 Treating security, reliability and automation as core engineering practices
 - 🧠 Progressively exploring ML, LLM applications, inference serving and GPU systems
 - 🛠️ Turning learning into practical labs, projects and technical documentation
+- 🎯 Current priority: strong systems foundations—IT support, operating systems, Linux and networking—before progressing into advanced platform and AI infrastructure work
 
 > **My approach:** understand the fundamentals, build in a lab, test and troubleshoot, document the evidence, then improve it.
 
@@ -37,11 +38,18 @@ My long-term focus is the infrastructure behind modern AI: Linux and networking,
 
 <div align="center">
 
-**IT & SYSTEMS** → **LINUX / NETWORKING** → **AWS CLOUD** → **DEVOPS** → **KUBERNETES** → **PLATFORM ENGINEERING** → **MLOps / LLMOps** → **AI INFRASTRUCTURE** → **AI INFERENCE / GPU** → **DISTRIBUTED AI & SRE**
+**SYSTEMS FOUNDATIONS** → **CLOUD & AUTOMATION** → **PLATFORM ENGINEERING** → **MLOps / LLMOps** → **AI INFRASTRUCTURE** → **GPU & DISTRIBUTED AI** → **SRE / RELIABLE AI SYSTEMS**
 
 </div>
 
-This is my learning and career direction—not a claim of professional experience in every area. I will add technologies and project evidence as I complete them.
+My roadmap develops through four connected stages:
+
+- **Foundations:** IT support, Linux, networking, Python, databases and AWS fundamentals.
+- **Infrastructure & platforms:** containers, Kubernetes, infrastructure as code, CI/CD, GitOps and internal developer platforms.
+- **AI systems:** ML foundations, MLOps, LLM applications, agentic workflows and production inference.
+- **Advanced systems:** GPU architecture and performance, CUDA, distributed AI/HPC, observability, SRE and FinOps.
+
+**Security, reliability and automation run through every stage.** This is my intended learning and career progression—not a claim of professional experience in every area. I will show progress through completed labs, projects, technical evidence and measured results.
 
 ## 🧰 Technical skills & tools learning map
 
