@@ -142,6 +142,8 @@ These three achievement tracks are reviewed independently. Badges recognise docu
 - [450-Day Roadmap monthly evidence](https://github.com/Manthanpatel210/450-days-ai-infrastructure-engineer/blob/main/ACHIEVEMENTS/README.md)
 - [AI Infrastructure Portfolio monthly evidence](https://github.com/Manthanpatel210/ai-infrastructure-portfolio/blob/main/ACHIEVEMENTS/README.md)
 
+**Explore the medal criteria:** [IT Support badges](https://github.com/Manthanpatel210/IT-Support-Networking-Cloud-Portfolio/tree/main/ACHIEVEMENTS/badge-criteria) · [Roadmap badges](https://github.com/Manthanpatel210/450-days-ai-infrastructure-engineer/tree/main/ACHIEVEMENTS/badge-criteria) · [AI Infrastructure portfolio badges](https://github.com/Manthanpatel210/ai-infrastructure-portfolio/tree/main/ACHIEVEMENTS/badge-criteria)
+
 ## 🔐 How I engineer and document
 
 Every substantial lab or project should include:
