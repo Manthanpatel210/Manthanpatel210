@@ -108,23 +108,23 @@ My learning and project work is organised around the engineering foundations tha
 </table>
 
 
-## 📊 Engineering performance & monthly badges
+## 📊 Engineering performance & achievement record
 
 <div align="center">
 
-<img src="assets/engineering-performance.svg" alt="Engineering performance dashboard: LeetCode Easy, Medium and Hard percentile stats and monthly badge collection" width="100%">
+<img src="assets/engineering-performance.svg" alt="Engineering dashboard showing coding-problem difficulty distribution and verified monthly achievements" width="100%">
 
 </div>
 
-The left panel uses **LeetCode “beats” percentiles** for Easy, Medium and Hard. These are platform comparison statistics—not percentages invented from my own task list. The figures will be connected after my LeetCode profile is linked.
+**Coding-problem percentages show each difficulty as a share of all problems solved** (Easy ÷ total, Medium ÷ total and Hard ÷ total). They are not LeetCode percentile or “beats” scores. Counts will be published only when supported by a linked coding-platform profile or a documented problem log; until then, they are marked as not yet tracked.
 
-My IT Support, 450-day roadmap and professional AI Infrastructure project work are tracked as three separate evidence streams. Each month-end review measures consistency, problems attempted and resolved, difficulty, practical validation and documentation. The monthly badge is a unique visual earned from verified work; it is not a certificate or job title.
+Engineering work is measured separately from coding problems. Labs, troubleshooting, roadmap progress and completed projects are not converted into coding-problem counts. The three repositories below keep their own evidence and monthly reviews:
 
-- [IT Support, Networking & Cloud monthly evidence](https://github.com/Manthanpatel210/IT-Support-Networking-Cloud-Portfolio/tree/main/ACHIEVEMENTS)
-- [450-Day AI Infrastructure roadmap monthly evidence](https://github.com/Manthanpatel210/450-days-ai-infrastructure-engineer/tree/main/ACHIEVEMENTS)
-- [AI Infrastructure project portfolio monthly evidence](https://github.com/Manthanpatel210/ai-infrastructure-portfolio/tree/main/ACHIEVEMENTS)
+- [IT Support, Networking & Cloud — learning and lab evidence](https://github.com/Manthanpatel210/IT-Support-Networking-Cloud-Portfolio/tree/main/ACHIEVEMENTS)
+- [450-Day AI Infrastructure Roadmap — study, assessments and lab evidence](https://github.com/Manthanpatel210/450-days-ai-infrastructure-engineer/tree/main/ACHIEVEMENTS)
+- [AI Infrastructure Portfolio — completed project evidence](https://github.com/Manthanpatel210/ai-infrastructure-portfolio/tree/main/ACHIEVEMENTS)
 
-**Badge count starts at zero in this redesigned system.** A new badge is added only after the month has ended and its work has been reviewed. Previous interim title medals and generic criteria badges have been removed.
+**New badge collection: 0 earned.** Monthly badges are added only after a review of completed, verifiable work. No badge is automatic, and badges are not professional certifications.
 
 ## 🔐 How I engineer and document
 
