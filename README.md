@@ -30,6 +30,16 @@ I learn by combining structured study with practical labs, project work, testing
 - Building projects with clear setup instructions, validation and troubleshooting evidence
 - Progressively exploring platform engineering, AI inference and GPU infrastructure
 
+## Technical development
+
+These are the technical areas in my learning and project roadmap, not a claim of professional-level proficiency.
+
+- **Systems and networking:** Linux/Unix, Windows, hardware fundamentals, TCP/IP, DNS and troubleshooting
+- **Cloud and automation:** AWS fundamentals, Bash, Python, Git/GitHub and Terraform
+- **Containers and delivery:** Docker, Kubernetes, CI/CD and infrastructure automation
+- **Reliability and security:** monitoring, observability, incident troubleshooting and cloud security fundamentals
+- **Data and AI infrastructure:** SQL/DBMS, distributed systems, MLOps/LLMOps, AI inference and GPU infrastructure
+
 ## Selected work
 
 ### AI Infrastructure Portfolio
