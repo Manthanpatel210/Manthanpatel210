@@ -51,41 +51,23 @@ My roadmap develops through four connected stages:
 
 **Security, reliability and automation run through every stage.** This is my intended learning and career progression—not a claim of professional experience in every area. I will show progress through completed labs, projects, technical evidence and measured results.
 
-## 🧰 Technical skills & tools learning map
+## 🧰 Engineering focus
 
-The following skills and tools are mapped to my 450-day roadmap. They represent topics I plan to study and practise; I will distinguish learning, hands-on practice and completed project experience in my documentation.
+My learning and project work is organised around the engineering foundations that recur across AI infrastructure, platform engineering and production systems roles.
 
-### Systems, programming & software engineering
-<p><img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,python,go,cpp,rust,git,github&theme=dark" alt="Linux, Ubuntu, Bash, Python, Go, C++, Rust, Git and GitHub"></p>
+### Current foundations
+- **Systems:** Linux administration, Windows support, networking, TCP/IP, DNS, troubleshooting and Bash.
+- **Programming:** Python, SQL, Git/GitHub, APIs, debugging and software engineering fundamentals.
+- **Cloud & automation:** AWS fundamentals, cloud networking, IAM, Terraform, Docker, Kubernetes and CI/CD.
+- **Engineering practice:** reproducible labs, root-cause analysis, testing, technical documentation, security and observability.
 
-Linux · Windows · Bash · Python · Go · C++ · Rust fundamentals · SQL · DSA · Clean code · Testing · Debugging · Concurrency · Multithreading · REST APIs
+### Advanced roadmap focus
+- **Platform & MLOps:** Kubernetes internals, GitOps, platform engineering, MLflow, model lifecycle and deployment.
+- **AI inference:** model serving, vLLM, NVIDIA Triton, latency/throughput measurement and inference optimisation.
+- **GPU & HPC:** CUDA, GPU telemetry, NVIDIA DCGM, Slurm, cluster operations, InfiniBand/RDMA and distributed workloads.
+- **Reliability & governance:** OpenTelemetry, Prometheus, Grafana, SLOs, incident response, capacity planning, security and cost controls.
 
-### Cloud, networking, DevOps & security
-<p><img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,terraform,ansible,githubactions,jenkins&theme=dark" alt="AWS, Azure, Google Cloud, Docker, Kubernetes, Terraform, Ansible, GitHub Actions and Jenkins"></p>
-
-AWS · Azure · GCP · IAM · EC2 · VPC · S3 · EBS · RDS · Route 53 · ELB · CloudWatch · DNS · TCP/IP · BGP · VLAN · SSH · TLS · Docker · Kubernetes · Terraform · Ansible · CI/CD · GitOps · Helm · Argo CD · Vault · OPA · Trivy · SBOM · Syft · Cosign
-
-### Backend, data & enterprise engineering
-<p><img src="https://skillicons.dev/icons?i=fastapi,postgres,mysql,redis,kafka,html,css,js,react&theme=dark" alt="FastAPI, PostgreSQL, MySQL, Redis, Kafka, HTML, CSS, JavaScript and React"></p>
-
-FastAPI · PostgreSQL · SQL · Redis · Kafka · REST · gRPC · OAuth · Authentication · Integrations · System design · Caching · Load balancing · Customer requirements · Communication and technical presentations
-
-### Platform engineering, ML & agentic AI
-<p><img src="https://skillicons.dev/icons?i=kubernetes,pytorch,tensorflow&theme=dark" alt="Kubernetes, PyTorch and TensorFlow"></p>
-
-Backstage · Kubernetes Operators · NVIDIA GPU Operator · GPU scheduling · NumPy · Pandas · PyTorch · Transformers · Hugging Face · ONNX · MLflow · DVC · RAG · Embeddings · Vector databases · LangChain · LangGraph · MCP · Agentic AI · OpenAI · Azure OpenAI · AWS Bedrock · Vertex AI · n8n
-
-### AI inference, GPU & distributed systems
-<p><img src="https://skillicons.dev/icons?i=linux,python,cpp,docker,kubernetes&theme=dark" alt="Linux, Python, C++, Docker and Kubernetes"></p>
-
-vLLM · NVIDIA Triton · SGLang · TensorRT-LLM · KServe · CUDA · CUTLASS · Nsight Systems · Nsight Compute · DCGM · MIG · NVLink · FP16 · BF16 · FP8 · INT8 · INT4 · MPI · OpenMPI · Slurm · Apptainer · NCCL · Ceph · Lustre · NVMe · RDMA · RoCE · InfiniBand · Tensor / pipeline parallelism
-
-### Observability, SRE & FinOps
-<p><img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" alt="Prometheus and Grafana"></p>
-
-OpenTelemetry · Prometheus · Grafana · Logs · Metrics · Distributed tracing · SLIs · SLOs · Error budgets · Incident response · Chaos engineering · High availability · Disaster recovery · Capacity planning · FinOps · GPU cost optimisation
-
-**Note:** This is a roadmap-aligned learning map, not a certification or proficiency claim. Some specialist technologies are scheduled for later phases. See the detailed [450-day technology, roles and projects plan](TECHNOLOGY-ROADMAP.md).
+**Accuracy note:** These are learning and project focus areas, not a claim of professional proficiency in every technology. I will promote a tool into demonstrated experience only when I have a completed project or lab with reproducible evidence.
 
 ## 🚀 Featured repositories
 
