@@ -125,21 +125,6 @@ OpenTelemetry · Prometheus · Grafana · Logs · Metrics · Distributed tracing
   </tr>
 </table>
 
-## 📈 GitHub activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Manthanpatel210&show_icons=true&hide_border=true&bg_color=071426&title_color=42CFFF&icon_color=42CFFF&text_color=D6E6F5&rank_icon=github" alt="GitHub profile statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manthanpatel210&layout=compact&hide_border=true&bg_color=071426&title_color=42CFFF&text_color=D6E6F5" alt="Most used languages">
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Manthanpatel210&hide_border=true&background=071426&ring=42CFFF&fire=42CFFF&currStreakLabel=42CFFF&sideLabels=D6E6F5&dates=91AFCB&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak">
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Manthanpatel210&bg_color=071426&color=D6E6F5&line=42CFFF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%">
-</div>
-
 ## 🔐 How I engineer and document
 
 Every substantial lab or project should include:
