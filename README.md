@@ -125,6 +125,23 @@ OpenTelemetry · Prometheus · Grafana · Logs · Metrics · Distributed tracing
   </tr>
 </table>
 
+
+## 🏅 Monthly achievement badges
+
+These three achievement tracks are reviewed independently. Badges recognise documented work and evidence—not planned study, unverified skills or professional certifications. December awards shown here are **interim progress awards**; the final review is scheduled for 31 December 2026.
+
+<div align="center">
+
+<a href="https://github.com/Manthanpatel210/IT-Support-Networking-Cloud-Portfolio/tree/main/ACHIEVEMENTS"><img src="https://raw.githubusercontent.com/Manthanpatel210/IT-Support-Networking-Cloud-Portfolio/main/ACHIEVEMENTS/december-2026.svg" alt="IT Support — Technical Learning Documenter" width="32%"></a>
+<a href="https://github.com/Manthanpatel210/450-days-ai-infrastructure-engineer/tree/main/ACHIEVEMENTS"><img src="https://raw.githubusercontent.com/Manthanpatel210/450-days-ai-infrastructure-engineer/main/ACHIEVEMENTS/december-2026.svg" alt="450-day roadmap — Roadmap Foundations Builder" width="32%"></a>
+<a href="https://github.com/Manthanpatel210/ai-infrastructure-portfolio/tree/main/ACHIEVEMENTS"><img src="https://raw.githubusercontent.com/Manthanpatel210/ai-infrastructure-portfolio/main/ACHIEVEMENTS/december-2026.svg" alt="AI Infrastructure professional portfolio — Portfolio Foundation Builder" width="32%"></a>
+
+</div>
+
+- [IT Support monthly evidence](https://github.com/Manthanpatel210/IT-Support-Networking-Cloud-Portfolio/blob/main/ACHIEVEMENTS/README.md)
+- [450-Day Roadmap monthly evidence](https://github.com/Manthanpatel210/450-days-ai-infrastructure-engineer/blob/main/ACHIEVEMENTS/README.md)
+- [AI Infrastructure Portfolio monthly evidence](https://github.com/Manthanpatel210/ai-infrastructure-portfolio/blob/main/ACHIEVEMENTS/README.md)
+
 ## 🔐 How I engineer and document
 
 Every substantial lab or project should include:
