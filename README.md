@@ -107,25 +107,6 @@ My learning and project work is organised around the engineering foundations tha
   </tr>
 </table>
 
-
-## 📊 Engineering performance & achievement record
-
-<div align="center">
-
-<img src="assets/engineering-performance.svg" alt="Engineering dashboard showing coding-problem difficulty distribution and verified monthly achievements" width="100%">
-
-</div>
-
-**Coding-problem percentages show each difficulty as a share of all problems solved** (Easy ÷ total, Medium ÷ total and Hard ÷ total). They are not LeetCode percentile or “beats” scores. Counts will be published only when supported by a linked coding-platform profile or a documented problem log; until then, they are marked as not yet tracked.
-
-Engineering work is measured separately from coding problems. Labs, troubleshooting, roadmap progress and completed projects are not converted into coding-problem counts. The three repositories below keep their own evidence and monthly reviews:
-
-- [IT Support, Networking & Cloud — learning and lab evidence](https://github.com/Manthanpatel210/IT-Support-Networking-Cloud-Portfolio/tree/main/ACHIEVEMENTS)
-- [450-Day AI Infrastructure Roadmap — study, assessments and lab evidence](https://github.com/Manthanpatel210/450-days-ai-infrastructure-engineer/tree/main/ACHIEVEMENTS)
-- [AI Infrastructure Portfolio — completed project evidence](https://github.com/Manthanpatel210/ai-infrastructure-portfolio/tree/main/ACHIEVEMENTS)
-
-**New badge collection: 0 earned.** Monthly badges are added only after a review of completed, verifiable work. No badge is automatic, and badges are not professional certifications.
-
 ## 🔐 How I engineer and document
 
 Every substantial lab or project should include:
