@@ -2,131 +2,65 @@
 
 <img src="https://raw.githubusercontent.com/Manthanpatel210/Manthanpatel210/main/assets/profile-banner.svg" alt="Manthan Patel — AI Infrastructure Engineering" width="100%">
 
-[![GitHub followers](https://img.shields.io/github/followers/Manthanpatel210?style=for-the-badge&logo=github&label=Followers&color=1677ff)](https://github.com/Manthanpatel210?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=Manthanpatel210&style=for-the-badge&color=1677ff)](https://github.com/Manthanpatel210)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0b9fe8?style=for-the-badge&logo=vercel&logoColor=white)](https://ai-infrastructure-portfolio-six.vercel.app/)
-
 # Manthan Patel
 
-### AI Infrastructure Engineering · AI Systems
+**Aspiring AI Infrastructure Engineer**
 
-**Building secure, scalable and reliable infrastructure for modern AI workloads.**
+Linux · Cloud · DevOps · Platform Engineering · AI Systems
 
-[GitHub](https://github.com/Manthanpatel210) · [Portfolio](https://ai-infrastructure-portfolio-six.vercel.app/) · [450-Day Roadmap](https://github.com/Manthanpatel210/450-days-ai-infrastructure-engineer)
+[Portfolio](https://ai-infrastructure-portfolio-six.vercel.app/) · [GitHub Repositories](https://github.com/Manthanpatel210?tab=repositories) · [450-Day Roadmap](https://github.com/Manthanpatel210/450-days-ai-infrastructure-engineer)
 
 </div>
 
 ---
 
-## 👋 About me
+## About
 
-I'm an aspiring **AI Infrastructure Engineer** based in the **United Arab Emirates**. I'm building my engineering foundations through structured learning, hands-on labs and documented projects.
+I'm building towards a career in **AI Infrastructure Engineering**, with a focus on the systems and platforms that make modern AI workloads reliable, secure and scalable.
 
-My long-term focus is the infrastructure behind modern AI: Linux and networking, secure cloud platforms, DevOps automation, Kubernetes, platform engineering, MLOps/LLMOps, AI inference, GPU performance and distributed AI systems.
+My learning path starts with IT support, operating systems, Linux and networking, then progresses through cloud engineering, automation, DevOps, Kubernetes, platform engineering, MLOps and AI infrastructure.
 
-- 🧭 Following a structured **450-day AI Infrastructure Engineering roadmap**
-- ☁️ Building foundations in Linux, networking, AWS and multi-cloud infrastructure
-- ⚙️ Learning DevOps, infrastructure as code, Kubernetes and platform engineering
-- 🔐 Treating security, reliability and automation as core engineering practices
-- 🧠 Progressively exploring ML, LLM applications, inference serving and GPU systems
-- 🛠️ Turning learning into practical labs, projects and technical documentation
-- 🎯 Current priority: strong systems foundations—IT support, operating systems, Linux and networking—before progressing into advanced platform and AI infrastructure work
+I learn by combining structured study with practical labs, project work, testing and technical documentation. This profile distinguishes learning goals from work that I have actually implemented and validated.
 
-> **My approach:** understand the fundamentals, build in a lab, test and troubleshoot, document the evidence, then improve it.
+## Current focus
 
-## 🧭 Engineering direction
+- Strengthening IT, operating-system, Linux and networking fundamentals
+- Learning cloud infrastructure, AWS concepts and infrastructure automation
+- Developing practical skills in scripting, Git, containers and DevOps workflows
+- Building projects with clear setup instructions, validation and troubleshooting evidence
+- Progressively exploring platform engineering, AI inference and GPU infrastructure
 
-<div align="center">
+## Selected work
 
-**SYSTEMS FOUNDATIONS** → **CLOUD & AUTOMATION** → **PLATFORM ENGINEERING** → **MLOps / LLMOps** → **AI INFRASTRUCTURE** → **GPU & DISTRIBUTED AI** → **SRE / RELIABLE AI SYSTEMS**
+### AI Infrastructure Portfolio
+My project portfolio for practical infrastructure work, technical documentation and validated engineering outcomes.
 
-</div>
+[View portfolio repository](https://github.com/Manthanpatel210/ai-infrastructure-portfolio) · [Open live website](https://ai-infrastructure-portfolio-six.vercel.app/)
 
-My roadmap develops through four connected stages:
+**Current project:** Linux Server Health & Troubleshooting Toolkit — a read-only Bash utility. Implementation is drafted; runtime validation is still pending.
 
-- **Foundations:** IT support, Linux, networking, Python, databases and AWS fundamentals.
-- **Infrastructure & platforms:** containers, Kubernetes, infrastructure as code, CI/CD, GitOps and internal developer platforms.
-- **AI systems:** ML foundations, MLOps, LLM applications, agentic workflows and production inference.
-- **Advanced systems:** GPU architecture and performance, CUDA, distributed AI/HPC, observability, SRE and FinOps.
+### 450-Day AI Infrastructure Engineering Roadmap
+My structured learning record, including study notes, practical labs, assessments and interview preparation.
 
-**Security, reliability and automation run through every stage.** This is my intended learning and career progression—not a claim of professional experience in every area. I will show progress through completed labs, projects, technical evidence and measured results.
+[View roadmap](https://github.com/Manthanpatel210/450-days-ai-infrastructure-engineer)
 
-## 🧰 Engineering focus
+### IT Support, Networking & Cloud Portfolio
+A separate repository for IT support, hardware, networking and cloud fundamentals. It is intentionally kept separate from my AI Infrastructure project portfolio.
 
-My learning and project work is organised around the engineering foundations that recur across AI infrastructure, platform engineering and production systems roles.
+[View learning portfolio](https://github.com/Manthanpatel210/IT-Support-Networking-Cloud-Portfolio)
 
-### Current foundations
-- **Systems:** Linux administration, Windows support, networking, TCP/IP, DNS, troubleshooting and Bash.
-- **Programming:** Python, SQL, Git/GitHub, APIs, debugging and software engineering fundamentals.
-- **Cloud & automation:** AWS fundamentals, cloud networking, IAM, Terraform, Docker, Kubernetes and CI/CD.
-- **Engineering practice:** reproducible labs, root-cause analysis, testing, technical documentation, security and observability.
+## Engineering principles
 
-### Advanced roadmap focus
-- **Platform & MLOps:** Kubernetes internals, GitOps, platform engineering, MLflow, model lifecycle and deployment.
-- **AI inference:** model serving, vLLM, NVIDIA Triton, latency/throughput measurement and inference optimisation.
-- **GPU & HPC:** CUDA, GPU telemetry, NVIDIA DCGM, Slurm, cluster operations, InfiniBand/RDMA and distributed workloads.
-- **Reliability & governance:** OpenTelemetry, Prometheus, Grafana, SLOs, incident response, capacity planning, security and cost controls.
+- **Build before claiming:** list a technology as demonstrated only when I have practical evidence.
+- **Make work reproducible:** explain prerequisites, setup, commands and configuration.
+- **Test and validate:** include test results and measurements only after running them.
+- **Document troubleshooting:** record errors, root causes, fixes and remaining limitations.
+- **Improve iteratively:** refine projects as my understanding and engineering skills develop.
 
-**Accuracy note:** These are learning and project focus areas, not a claim of professional proficiency in every technology. I will promote a tool into demonstrated experience only when I have a completed project or lab with reproducible evidence.
+## Connect
 
-## 🚀 Featured repositories
+[GitHub](https://github.com/Manthanpatel210) · [Portfolio website](https://ai-infrastructure-portfolio-six.vercel.app/)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏗️ AI Infrastructure Engineering Roadmap</h3>
-      <a href="https://github.com/Manthanpatel210/450-days-ai-infrastructure-engineer">
-        <img src="https://img.shields.io/badge/OPEN_REPOSITORY-1677ff?style=for-the-badge&logo=github&logoColor=white" alt="Open roadmap repository">
-      </a>
-      <p>A structured 450-day learning journey covering IT foundations, Linux, networking, programming, AWS, DevOps, Kubernetes, platform engineering, MLOps and advanced AI infrastructure.</p>
-      <sub>Daily learning · Hands-on labs · Weekly assessments · Interview preparation</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 AI Infrastructure Portfolio</h3>
-      <a href="https://github.com/Manthanpatel210/ai-infrastructure-portfolio">
-        <img src="https://img.shields.io/badge/OPEN_REPOSITORY-1677ff?style=for-the-badge&logo=github&logoColor=white" alt="Open AI portfolio repository">
-      </a>
-      <p>My professional portfolio for selected engineering projects, architecture, technical case studies and measured outcomes.</p>
-      <a href="https://ai-infrastructure-portfolio-six.vercel.app/">View live portfolio ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🖥️ IT Support, Networking & Cloud Portfolio</h3>
-      <a href="https://github.com/Manthanpatel210/IT-Support-Networking-Cloud-Portfolio">
-        <img src="https://img.shields.io/badge/OPEN_REPOSITORY-1677ff?style=for-the-badge&logo=github&logoColor=white" alt="Open IT support repository">
-      </a>
-      <p>A separate learning workspace for IT support, hardware, networking, CompTIA A+/Network+ topics and cloud fundamentals.</p>
-      <sub>Kept separate from my AI Infrastructure engineering portfolio.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📌 Engineering project approach</h3>
-      <p>Build practical, reproducible projects with problem statements, architecture, implementation, security, validation, troubleshooting and results.</p>
-      <sub>Projects are featured as I complete and document them.</sub>
-    </td>
-  </tr>
-</table>
+---
 
-## 🔐 How I engineer and document
-
-Every substantial lab or project should include:
-
-1. **Objective** — the problem and expected outcome
-2. **Architecture** — components, workflow and design decisions
-3. **Implementation** — commands, code and configuration
-4. **Security** — identity, least privilege, secrets, network boundaries and vulnerability considerations
-5. **Validation** — tests and evidence that it works
-6. **Troubleshooting** — errors, root causes and fixes
-7. **Reliability & cost** — monitoring, failure handling and cost considerations where relevant
-8. **Lessons learned** — limitations and next improvements
-
-## 🤝 Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Manthanpatel210-111827?style=for-the-badge&logo=github)](https://github.com/Manthanpatel210)
-[![Portfolio](https://img.shields.io/badge/Portfolio-AI_Infrastructure-087ec4?style=for-the-badge&logo=vercel&logoColor=white)](https://ai-infrastructure-portfolio-six.vercel.app/)
-
-<sub>Learning in public. Building securely. Growing one practical engineering step at a time.</sub>
-
-</div>
+*This profile documents an active learning and project-building journey. It does not claim professional experience, mastery of every listed area or certifications that have not been earned.*
